@@ -1,0 +1,8 @@
+name: astrbot_plugin_punct_guard
+display_name: 出站标点守卫
+desc: 把 LLM 回复正文的句号换成换行，保护成对引号与 Markdown 代码片段。
+version: v1.0.0
+author: jiyek
+astrbot_version: ">=4.17.0"
+support_platforms:
+  - aiocqhttp
